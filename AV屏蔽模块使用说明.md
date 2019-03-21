@@ -1,4 +1,4 @@
-# AV屏蔽模块使用说明
+> 扩展设置地址：chrome-extension://iecammnlpogmogajmpdljiijmokjbpam/options.html
 
 ## 使用前需要注意
 * 此模块会阻止主页的某些请求，console会报很多网络错误，这是正常现象
